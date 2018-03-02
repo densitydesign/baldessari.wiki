@@ -2,10 +2,10 @@ Welcome to the baldessari wiki!
 
 How to install locally (on mac):
 
-* create a new virtualenv: `virtualenv my_new_env`
+* create a new virtualenv: `virtualenv env`
 
-* activate it: `source my_new_env/bin/activate`
+* activate it: `source env/bin/activate`
 
-* install the requirements: `sudo pip install -r requirments.txt`
+* install the requirements: `pip install -r requirments.txt`
 
-* run the server: `python baldessari/manage.py runserver`
+* run the server: `python baldessari_sketch/manage.py runserver`
